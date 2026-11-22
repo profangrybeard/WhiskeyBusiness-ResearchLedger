@@ -2,7 +2,7 @@
   "meta": {
     "title": "Research Ledger",
     "about": "Sources behind Whiskey Business. Each entry is one source. Summaries are notes written by Claude and paraphrased, not copies; each records whether Tim has checked it against the original. The use and design fields are Tim's alone.",
-    "updated": "2026-11-20",
+    "updated": "2026-11-21",
     "trust": {
       "primary": "Written at the time. Newspapers, court records, census.",
       "secondary": "A later history, article or museum page. Check its sources.",
@@ -1779,6 +1779,95 @@
         "checked_on": ""
       },
       "design": [],
+      "reading": []
+    },
+    {
+      "id": "021",
+      "kind": "book",
+      "title": "The Great Moonshine Conspiracy Trial of 1935",
+      "outlet": "History House Press, Keister Greer. A copy mailed by Cheryl Lindsey",
+      "source_date": "2003",
+      "period": "1928 to 1935",
+      "counties": [
+        "Franklin"
+      ],
+      "people": [
+        "Willie Carter Sharpe",
+        "Sherwood Anderson",
+        "Keister Greer"
+      ],
+      "themes": [
+        "law",
+        "protection",
+        "hauling",
+        "women"
+      ],
+      "bears_on": [
+        {
+          "feeling": "outlaw",
+          "evidence": "A chapter of Sharpe's testimony at the trial, starting on page 128 per Cheryl."
+        },
+        {
+          "feeling": "trust",
+          "scale": "federal",
+          "willingness": "",
+          "evidence": "The federal conspiracy case itself, followed day by day through newspaper reports of the trial."
+        },
+        {
+          "feeling": "trust",
+          "scale": "county",
+          "willingness": "",
+          "evidence": "The trial put the county's arrangement with officials on the record. Not yet read; pointer comes from the book's subject, not its pages."
+        }
+      ],
+      "url": "",
+      "cite": {
+        "author": "Greer, Keister",
+        "title": "The Great Moonshine Conspiracy Trial of 1935",
+        "container": "",
+        "place": "",
+        "publisher": "History House Press",
+        "date": "2003",
+        "pages": "",
+        "database": "",
+        "url": "",
+        "accessed": "",
+        "type": "book",
+        "archive": ""
+      },
+      "ai": {
+        "summarized_by": "Claude (Opus 5.5)",
+        "summarized_on": "2026-11-21",
+        "from": "Cheryl's email describing the book, and the Wikipedia article on the trial for the citation. The book itself was not read.",
+        "checked_by_tim": "",
+        "checked_on": ""
+      },
+      "design": [],
+      "sent_by": "Cheryl Lindsey",
+      "sent_date": "2026-11-21",
+      "trust": "unread",
+      "summary": [
+        "Cheryl mailed Tim a copy on November 20. She describes it as a compilation of newspaper articles written during the 1935 trial in Roanoke.",
+        "Her account: the government's records of the trial went missing, found gone in the 1950s, so newspaper reports are what is left. The book follows the trial through them.",
+        "She flags a synopsis of the trial by Sherwood Anderson on page 1. Anderson attended the trial and wrote about it.",
+        "She flags Willie Carter Sharpe's testimony, in a chapter starting on page 128, marked with a pink tab.",
+        "The Wikipedia article on the trial lists the book as by Keister Greer, History House Press, 2003, and says Greer looked into the missing files in the 1990s."
+      ],
+      "numbers": [],
+      "use": "",
+      "leads": [
+        "The physical copy arrives Monday, November 23. Page 1 (Anderson) and page 128 (Sharpe) are the places to start.",
+        "Add the book to Reading Notes when reading starts, so page notes sync here.",
+        "Compare Sharpe's testimony in the book with the 1935 clippings in 002 and 015, and the indictment in 001.",
+        "Cheryl's follow-up email names an audiobook, Willie: Rum Running Queen by Louella Bryant (Black Rose Writing, 2024). Its Audible listing calls it based on the true story of Sharpe. A novel, so texture only, like 012.",
+        "The copy is on loan from Cheryl, who wants to read it after the project."
+      ],
+      "verify": [
+        "Citation details come from Wikipedia's reference list, not the book. Check author, publisher, place and year against the title page when it arrives.",
+        "Cheryl says Anderson bought the Ripshin farm after the 1935 trial and lived there 16 more years. Anderson died in 1941, six years later, and Ripshin is usually dated to the 1920s. Check a public source such as the Ripshin historic register listing.",
+        "Cheryl notes the idea that Anderson was fascinated with Sharpe is speculation with no firm evidence. She says so herself.",
+        "The Audible listing for the Bryant novel dates the trial to 1934. The trial ran in 1935."
+      ],
       "reading": []
     }
   ]
