@@ -2,7 +2,7 @@
   "meta": {
     "title": "Research Ledger",
     "about": "Sources behind Whiskey Business. Each entry is one source. Summaries are notes written by Claude and paraphrased, not copies; each records whether Tim has checked it against the original. The use and design fields are Tim's alone.",
-    "updated": "2026-11-24",
+    "updated": "2026-11-27",
     "trust": {
       "primary": "Written at the time. Newspapers, court records, census.",
       "secondary": "A later history, article or museum page. Check its sources.",
@@ -1867,6 +1867,95 @@
         "Cheryl says Anderson bought the Ripshin farm after the 1935 trial and lived there 16 more years. Anderson died in 1941, six years later, and Ripshin is usually dated to the 1920s. Check a public source such as the Ripshin historic register listing.",
         "Cheryl notes the idea that Anderson was fascinated with Sharpe is speculation with no firm evidence. She says so herself.",
         "The Audible listing for the Bryant novel dates the trial to 1934. The trial ran in 1935."
+      ],
+      "reading": []
+    },
+    {
+      "id": "022",
+      "kind": "screen",
+      "title": "The Andy Griffith Show, \"Alcohol and Old Lace\"",
+      "outlet": "CBS, season 1, episode 17. Recommended to Tim by his brother-in-law",
+      "source_date": "1961-01-30",
+      "period": "1961, set in its own present day",
+      "counties": [],
+      "people": [
+        "Charity Grace",
+        "Gladys Hurlbut",
+        "Jack Prince"
+      ],
+      "themes": [
+        "law",
+        "women",
+        "craft",
+        "place"
+      ],
+      "bears_on": [
+        {
+          "feeling": "outlaw",
+          "evidence": "Two respectable spinster sisters run a still inside their flower hothouse, which they pass off as a flower making machine, and sell the liquor to anyone with an occasion to celebrate."
+        },
+        {
+          "feeling": "trust",
+          "scale": "county",
+          "willingness": "",
+          "evidence": "The sisters tip off the sheriff about rival moonshiners, so the local law clears out their competition for them."
+        },
+        {
+          "feeling": "trust",
+          "scale": "county",
+          "willingness": "",
+          "evidence": "Once he finds the still, the sheriff has his deputy smash it with an axe but does not arrest the sisters."
+        }
+      ],
+      "url": "https://www.imdb.com/title/tt0512399/",
+      "cite": {
+        "author": "",
+        "title": "Alcohol and Old Lace",
+        "container": "The Andy Griffith Show",
+        "place": "",
+        "publisher": "CBS",
+        "date": "1961-01-30",
+        "pages": "",
+        "number": "season 1, episode 17",
+        "database": "",
+        "url": "",
+        "accessed": "",
+        "type": "tv",
+        "archive": ""
+      },
+      "ai": {
+        "summarized_by": "Claude (Opus 5.5)",
+        "summarized_on": "2026-11-27",
+        "from": "Episode pages on the Mayberry Wiki (Fandom) and the Mayberry Historical Society site (mayberry.info), and the epguides episode list. IMDb refuses automated reading, so the IMDb page was not read. The episode itself was not watched.",
+        "checked_by_tim": "",
+        "checked_on": ""
+      },
+      "design": [],
+      "sent_by": "Tim Lindsey",
+      "sent_date": "2026-11-27",
+      "trust": "fiction",
+      "summary": [
+        "A 1961 episode of the CBS sitcom set in Mayberry, a fictional North Carolina town. It first aired January 30, 1961.",
+        "The sheriff, Andy Taylor, and his deputy, Barney Fife, think they have shut down moonshining in the county after a run of arrests. Most of the arrests came from tips sent in by the Morrison sisters.",
+        "The town drunk, Otis, turns up drunk anyway, so the two search the county for the still that supplied him.",
+        "Opie, Andy's son, finds it while picking flowers. The sisters, Clarabelle and Jennifer Morrison, keep it in their flower hothouse and call it a flower making machine. The fan pages spell their liquor an elixer.",
+        "The sisters say they sell only for special occasions, but they sell to anyone who can name one. One townsman claims a religious holiday to get a bottle.",
+        "Andy has Barney smash the still. The sisters are not arrested. Fancy Gap is named as a place to search for stills.",
+        "Credits on mayberry.info: directed by Gene Reynolds, written by Jack Elinson and Charles Stewart. Jack Prince plays a moonshiner, Ben Sewell, in his first appearance on the show.",
+        "It is a comedy. Its events are story, not history."
+      ],
+      "numbers": [],
+      "use": "",
+      "leads": [
+        "Fancy Gap is a community in Carroll County, Virginia, on the Blue Ridge just over the line from Mount Airy, the town Mayberry is modeled on. That puts the show's moonshine country next to the game's county.",
+        "Jack Prince goes on to play another moonshiner, Rafe Hollister, in later episodes, including \"The County Nurse\" (season 2) and \"Rafe Hollister Sings\" (season 3) per epguides. Other moonshine episodes may be worth a look.",
+        "mayberry.info compares the sisters to the Baldwin sisters of The Waltons, who also make an elixir they treat as harmless. A second screen source for the same type.",
+        "Watch the episode to check the summary and the use of the word moonshine."
+      ],
+      "verify": [
+        "The pages disagree on Fancy Gap. The Mayberry Wiki puts it in Virginia; mayberry.info calls it a North Carolina location. It is in Carroll County, Virginia. Check the episode for how the script places it.",
+        "Director and writers come from one fan site only. The network is confirmed only for the series, not the episode. Check against the episode's own credits.",
+        "Both summaries come from fan wikis, not the episode. Treat them as a lead until the episode is watched."
       ],
       "reading": []
     }

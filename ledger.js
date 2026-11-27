@@ -6,7 +6,7 @@
 const $ = (sel, el = document) => el.querySelector(sel);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-const KIND = { clipping: 'Clipping', article: 'Article', scholarship: 'Scholarship', book: 'Book', family: 'Family note', place: 'Place', photo: 'Photo', person: 'Person' };
+const KIND = { clipping: 'Clipping', article: 'Article', scholarship: 'Scholarship', book: 'Book', family: 'Family note', place: 'Place', screen: 'Film or TV', photo: 'Photo', person: 'Person' };
 const TRUST = { primary: 'Primary', secondary: 'Secondary', family: 'Family', fiction: 'Fiction', ai: 'AI summary', unread: 'Unread' };
 const USE = { blank: 'Not written', written: 'Written' };
 const CHECKED = { unchecked: 'Not checked', checked: 'Checked by Tim' };
@@ -71,6 +71,7 @@ function mla(e) {
       const place = c.place ? ` [${c.place}]` : '';
       seg.push([`<i>${esc(c.container)}</i>${esc(place)}`, `${c.container}${place}`]);
     }
+    if (c.number) seg.push([esc(c.number), c.number]);
     if (c.publisher && c.publisher !== c.container) seg.push([esc(c.publisher), c.publisher]);
     if (c.date) seg.push([esc(mlaDate(c.date)), mlaDate(c.date)]);
     if (c.pages) seg.push([esc(`p. ${c.pages}`), `p. ${c.pages}`]);
