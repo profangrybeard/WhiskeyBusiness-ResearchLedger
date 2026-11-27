@@ -322,6 +322,18 @@
       "commits": [
         "e4fedd7"
       ]
+    },
+    {
+      "id": "L028",
+      "date": "2026-11-27",
+      "type": "direction",
+      "asked": "Tim sent an IMDb link to file: \"here's a new type of reference recommended by my brother in law\"",
+      "produced": "Identified the link as The Andy Griffith Show, \"Alcohol and Old Lace\" (1961). IMDb blocked reading, so summarized the episode from the Mayberry Wiki, mayberry.info and epguides as entry 022, trust fiction, unchecked. Added a screen kind and TV episode citation to the page and FILING.md.",
+      "outcome": "kept",
+      "why": "",
+      "commits": [
+        "e0e9f17"
+      ]
     }
   ]
 }
