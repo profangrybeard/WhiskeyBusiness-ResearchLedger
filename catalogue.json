@@ -2,7 +2,7 @@
   "meta": {
     "title": "Research Ledger",
     "about": "Sources behind Whiskey Business. Each entry is one source. Summaries are notes written by Claude and paraphrased, not copies; each records whether Tim has checked it against the original. The use and design fields are Tim's alone.",
-    "updated": "2026-11-27",
+    "updated": "2026-12-12",
     "trust": {
       "primary": "Written at the time. Newspapers, court records, census.",
       "secondary": "A later history, article or museum page. Check its sources.",
@@ -1957,6 +1957,121 @@
         "Director and writers come from one fan site only. The network is confirmed only for the series, not the episode. Check against the episode's own credits.",
         "Both summaries come from fan wikis, not the episode. Treat them as a lead until the episode is watched."
       ],
+      "reading": []
+    },
+    {
+      "id": "023",
+      "kind": "article",
+      "title": "Moonshine in the Mountains",
+      "outlet": "Flat Rock Together",
+      "source_date": "",
+      "period": "",
+      "counties": [],
+      "people": [],
+      "themes": [
+        "church",
+        "law",
+        "place"
+      ],
+      "bears_on": [],
+      "url": "https://www.flatrocktogether.com/good-news/moonshine-in-the-mountains",
+      "cite": {
+        "author": "",
+        "title": "Moonshine in the Mountains",
+        "container": "Flat Rock Together",
+        "place": "",
+        "publisher": "",
+        "date": "",
+        "pages": "",
+        "database": "",
+        "url": "https://www.flatrocktogether.com/good-news/moonshine-in-the-mountains",
+        "accessed": "",
+        "type": "web",
+        "archive": ""
+      },
+      "sent_by": "Cheryl Lindsey",
+      "sent_date": "2026-12-12",
+      "trust": "unread",
+      "summary": [
+        "Not read yet. The page could not be opened on the nightly run because the fetch needed an approval no one was there to give. Nothing here comes from the article. Title and site are from the email subject and link."
+      ],
+      "numbers": [],
+      "use": "",
+      "leads": [
+        "Cheryl's note: she calls it probably the best article she has read so far, and says it is backed up with good sources.",
+        "Cheryl's note: an Episcopal church had an emptied grave, its occupant moved to another plot, that moonshiners used to store and sell liquor. She says the grave of a man named John Brown was known locally to be open for business.",
+        "Read the article's own source list once the page opens. Those sources may be worth separate entries."
+      ],
+      "verify": [
+        "The church, the grave and the man's name come only from Cheryl's email, not the article. Check all three against the page.",
+        "Place unknown. Flat Rock is likely the Flat Rock in Henderson County, North Carolina, judging by the site name, not Carroll County. Confirm before using."
+      ],
+      "ai": {
+        "summarized_by": "",
+        "summarized_on": "",
+        "from": "nothing yet, not read",
+        "checked_by_tim": "",
+        "checked_on": ""
+      },
+      "design": [],
+      "reading": []
+    },
+    {
+      "id": "024",
+      "kind": "article",
+      "title": "Maggie Bailey: Queen of Appalachian Moonshine",
+      "outlet": "Boozemakers",
+      "source_date": "",
+      "period": "",
+      "counties": [],
+      "people": [
+        "Maggie Bailey"
+      ],
+      "themes": [
+        "women",
+        "law",
+        "protection"
+      ],
+      "bears_on": [],
+      "url": "https://www.boozemakers.com/articles/maggie-bailey-queen-of-appalachian-moonshine",
+      "cite": {
+        "author": "",
+        "title": "Maggie Bailey: Queen of Appalachian Moonshine",
+        "container": "Boozemakers",
+        "place": "",
+        "publisher": "",
+        "date": "",
+        "pages": "",
+        "database": "",
+        "url": "https://www.boozemakers.com/articles/maggie-bailey-queen-of-appalachian-moonshine",
+        "accessed": "",
+        "type": "web",
+        "archive": ""
+      },
+      "sent_by": "Cheryl Lindsey",
+      "sent_date": "2026-12-12",
+      "trust": "unread",
+      "summary": [
+        "Not read yet. The page could not be opened on the nightly run because the fetch needed an approval no one was there to give. Nothing here comes from the article. Title is from the link, subject line \"Maggie Bailey\"."
+      ],
+      "numbers": [],
+      "use": "",
+      "leads": [
+        "Cheryl's note: she calls it the best, most detailed article she has found on Maggie Bailey.",
+        "Maggie Bailey is already named in 004, which calls her the queen of the mountain bootleggers, from Clovertown, Kentucky, and says she helped needy families."
+      ],
+      "verify": [
+        "Title taken from the URL, not the page. Check the exact title, author and date when read.",
+        "004 places her in Kentucky, not Carroll County. Confirm place and dates against this article."
+      ],
+      "ai": {
+        "summarized_by": "",
+        "summarized_on": "",
+        "from": "nothing yet, not read",
+        "checked_by_tim": "",
+        "checked_on": ""
+      },
+      "design": [],
       "reading": []
     }
   ]
